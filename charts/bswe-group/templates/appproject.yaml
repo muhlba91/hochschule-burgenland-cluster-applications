@@ -45,6 +45,7 @@ spec:
       description: "privileges to group-{{ .Values.name }}"
       policies:
         - "p, proj:bswe-group-{{ .Values.name }}:bswe-group-{{ .Values.name }}, applications, *, *, allow"
+        - "p, proj:bswe-group-{{ .Values.name }}:bswe-group-{{ .Values.name }}, logs, get, bswe-group-{{ .Values.name }}/*, allow"
       groups:
       {{- if .Values.accessGroup1 }}
         - {{ .Values.accessPrefix }}{{ .Values.accessGroup1 }}
