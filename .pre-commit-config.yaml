@@ -48,9 +48,9 @@ repos:
         entry: shellcheck
         language: system
         types: [shell]
-      - id: markdownlint-cli2
-        name: markdownlint-cli2
-        entry: markdownlint-cli2
+      - id: rumdl
+        name: rumdl
+        entry: mise exec -- rumdl check
         language: system
         types: [markdown]
         exclude: ^LICENSE\.md$
