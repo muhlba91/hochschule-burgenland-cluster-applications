@@ -1,6 +1,6 @@
 dependencies:
 - name: vcluster
   repository: https://charts.loft.sh
-  version: 0.38.0
-digest: sha256:b9bcd4994e687702a5ff677bc6f4bc7aae84d207eb8fd77c56eef86b9f60a830
-generated: "2026-11-18T07:17:24.491349561Z"
+  version: 0.38.1
+digest: sha256:130c8dc1604e92e1cf217cfaeef120ded80d7c1e2a74820ff1ff46cd4cc33678
+generated: "2026-12-16T19:56:43.094934785Z"
